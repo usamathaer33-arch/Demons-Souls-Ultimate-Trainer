@@ -14,6 +14,52 @@ Demon's Souls Ultimate Trainer brings gameplay modifiers, item management and sa
 
 It features a dark Obsidian interface, searchable item catalogs and separate workflows for live gameplay and save-copy editing.
 
+## Screenshots
+
+Interface screenshots from the V1.1 Polished RC retained in the Public Beta. Character and inventory examples use synthetic test data.
+
+### Trainer
+
+![Trainer](screenshots/01-trainer.png)
+
+### Item Spawner
+
+![Item Spawner](screenshots/09-save-copy-catalog.png)
+
+### Player Editor
+
+![Player Editor](screenshots/04-player-editor.png)
+
+<details>
+<summary>More screenshots</summary>
+
+### Dashboard
+![Dashboard](screenshots/02-dashboard.png)
+
+### Live Item Spawner
+![Live Item Spawner](screenshots/03-item-spawner.png)
+
+### Equipment
+![Equipment](screenshots/05-equipment.png)
+
+### World Editor
+![World Editor](screenshots/06-world-editor.png)
+
+### Save Manager
+![Save Manager](screenshots/07-save-manager.png)
+
+### Settings
+![Settings](screenshots/08-settings.png)
+
+### Infinite Items & Ammo
+![Infinite Items & Ammo](screenshots/10-infinite-items-mode.png)
+
+</details>
+
+---
+
+
+
 ## Features
 
 | Feature | Status |
